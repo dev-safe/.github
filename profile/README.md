@@ -1,3 +1,4 @@
 # Dev Safe
 
-**Dev Safe**, is for now a litle startup by students in different domains and field, which build and ship projects arround them.
+**Dev Safe**, Cybersecurity and software development, built with Rust.
+A two-lane engineering agency in Yaoundé: penetration testing and security audits on one side, Rust backends and web & Flutter apps on the other.
